@@ -21,6 +21,7 @@ Here 8 hydrogen bonds were reversed to implant the ions. To dope ions in hydroge
 (You can use the `genice` command to dope ions in hydrogen-disordered ice.)
 
 `dope` branch is available [here](https://github.com/vitroid/GenIce/tree/dope) and will be merged to the `master` branch soon.
+
 ----
 
 `dope`ブランチで、水素秩序氷(氷2や氷8)にもイオンをドープできるようになりました。
