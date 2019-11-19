@@ -7,6 +7,7 @@ And dope ions with `analice`.
 
     analice 2.gro -c 0=NH4 -a 5=F > doped.gro
 
+Here 0th and 5th water molecules will be replaced by NH4 (united atom) and F ions, respectively.
 You will see the following message during the process.
 
 ```
