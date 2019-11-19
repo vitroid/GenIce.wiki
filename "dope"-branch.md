@@ -20,6 +20,8 @@ Here 8 hydrogen bonds were reversed to implant the ions. To dope ions in hydroge
 
 (You can use the `genice` command to dope ions in hydrogen-disordered ice.)
 
+----
+
 dopeブランチで、水素秩序氷(氷2や氷8)にもイオンをドープできるようになりました。
 例えば、氷2にイオンをドープする場合には、まずgeniceで氷2の構造を作ります。
 
