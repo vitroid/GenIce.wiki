@@ -106,9 +106,9 @@ JSON format contains the following information.
 
 The "polyhedron" that the cage plug-in can detect satisfies the following conditions and, unlike geometric polyhedra, allows curved faces. It does not detect cavities whose Euler characteristic is not 2, such as channels or pores.[MBO2007]
 
-1.A vertex is shared by two or three faces.
-2.Two faces share an edge.
-3.The Euler characteristic F-E+V is 2, where F, E, and V are the number of faces, edges, and vertices constituting the polyhedron.
+1. A vertex is shared by two or three faces.
+2. Two faces share an edge.
+3. The Euler characteristic F-E+V is 2, where F, E, and V are the number of faces, edges, and vertices constituting the polyhedron.
 
 ## References
 
