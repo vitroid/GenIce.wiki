@@ -1,3 +1,5 @@
+# Seven stages to produce an ice
+
 GenIce generates a large crystal structure of ice through seven stages from the structural information of the unit cell. After processing, each stage calls the Hook function defined in the Format plug-in, which creates the output data.
 
 If the Hook function is not defined, no unnecessary processing is done. For example, if the specified Format plug-in defines only Hook 1 (Treatment based only on the centroid position of water molecules), Stage 2 or later will not run.
