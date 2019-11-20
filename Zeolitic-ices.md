@@ -10,7 +10,11 @@ For example the following command will prepare an ice of SOD (Sodalite) structur
 
 ![Zeolitic ice SOD](https://github.com/vitroid/GenIce/raw/master/docs/SODx222.png)
 
-Figure: Zeolitic ice SOD
+Figure: Zeolitic ice SOD, drawn with the following command (extra plugins `genice-cif` and `genice-svg` are installed.)
+
+```bash
+genice zeolite[SOD] -f svg[shadow:rotatex=5:rotatey=5] -r 2 2 2 > SOD.svg
+```
 
 ----
 
@@ -26,4 +30,9 @@ Figure: Zeolitic ice SOD
 
 ![Zeolitic ice SOD](https://github.com/vitroid/GenIce/raw/master/docs/SODx222.png)
 
-図: ゼオライト氷SOD
+図: ゼオライト氷SOD, 下のコマンドで生成 (外部プラグイン `genice-cif` と `genice-svg` を使用.)
+
+```bash
+genice zeolite[SOD] -f svg[shadow:rotatex=5:rotatey=5] -r 2 2 2 > SOD.svg
+```
+
