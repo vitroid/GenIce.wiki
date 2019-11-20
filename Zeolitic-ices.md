@@ -8,6 +8,10 @@ For example the following command will prepare an ice of SOD (Sodalite) structur
 
     % genice zeolite[SOD] > SOD.gro
 
+![Zeolitic ice SOD](https://github.com/vitroid/GenIce/raw/master/docs/SODx222.png)
+
+Figure: Zeolitic ice SOD
+
 ----
 
 ゼオライトは氷とよく似た構造を持っています。例えば、ゼオライトMTNの構造は、氷XVIと同じネットワーク構造をもっています。これまでに200種類以上のゼオライトが発見され、そのほとんどは氷と同じ、4配位のネットワーク構造をもっているので、そのまま(準安定で仮想的な)氷の構造に変換することができます。
@@ -20,3 +24,6 @@ For example the following command will prepare an ice of SOD (Sodalite) structur
 
     % genice zeolite[SOD] > SOD.gro
 
+![Zeolitic ice SOD](https://github.com/vitroid/GenIce/raw/master/docs/SODx222.png)
+
+図: ゼオライト氷SOD
