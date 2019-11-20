@@ -33,7 +33,8 @@ Although only a few kinds of guest molecules are preset, you can easily prepare 
 
 ```python
 import numpy as np
-# United-atom EO model with a dummy site
+
+# 3-site EO model
 LOC = 0.1436 # nm
 LCC = 0.1472 # nm
 
