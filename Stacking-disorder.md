@@ -1,6 +1,6 @@
 There are two polytypes in ice I,  a cubic Ic and a hexagonal Ih, whose Gibbs free energies are very close, but the latter is slightly more stable, and most naturally occurring ice I has an Ih structure.
 
-The relationship between ice Ic and ice Ih can be likened to that between fcc (face-centered cubic lattice) and hcp (hexagonal close-packed structure) in a close-packed structure. In other words, by changing the stacking order of the layers, it is possible to make a crystal with stacking disorder by mixing these two structures in any ratio. (In the case of ice, one layer is a honeycomb lattice. In a close-packed structure, one layer is a triangular lattice.)
+The relationship between ice Ic and ice Ih can be likened to that between fcc (face-centered cubic lattice) and hcp (hexagonal close-packed structure) in a close-packed structure. In other words, by changing the stacking order of the layers, it is possible to make a crystal of these two structures mixed in any ratio. (In the case of ice, one layer is a honeycomb lattice. In a close-packed structure, one layer is a triangular lattice.)
 
 GenIce can use the `one` plug-in to generate ice I with any stacking order. For example, if you want to generate a crystal with five layers of ice Ih and one layer of ice Ic, do the following.
 
