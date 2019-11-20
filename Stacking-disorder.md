@@ -6,7 +6,9 @@ GenIce can use the `one` plug-in to generate ice I with any stacking order. For 
 
     % genice one[hhhhhhchhhhhhhc] > SD.gro
 
-The `one` plug-in is included in [develop] (https://github.com/vitroid/GenIce/tree/develop) branch of GenIce. It will be merged into `master` soon.
+(Note: There also is an `eleven` plugin for hydrogen-ordered ice with stacking disorder.)
+
+The `one` plug-in is included in [develop](https://github.com/vitroid/GenIce/tree/develop) branch of GenIce. It will be merged into `master` soon.
 
 ----
 
@@ -17,5 +19,7 @@ The `one` plug-in is included in [develop] (https://github.com/vitroid/GenIce/tr
 GenIceはlatticeプラグインのoneプラグインを使って、任意のスタッキング順序の氷を生成できます。例えば、氷Ihが5層に対し、氷Icが1層介在した結晶を生成したいなら、以下のようにして下さい。
 
     % genice one[hhhhhchhhhhc] > SD.gro
+
+(積層無秩序性をもつ水素秩序氷XIを生成する`eleven`プラグインもあります。)
 
 oneプラグインは[`develop`ブランチ](https://github.com/vitroid/GenIce/tree/develop)に含まれています。近いうちに`master`に統合します。
