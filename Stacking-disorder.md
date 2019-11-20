@@ -4,7 +4,7 @@ The relationship between ice Ic and ice Ih can be likened to that between fcc (f
 
 GenIce can use the `one` plug-in to generate ice I with any stacking order. For example, if you want to generate a crystal with five layers of ice Ih and one layer of ice Ic, do the following.
 
-    % genice one [hhhhhhchhhhhhhc] > SD.gro
+    % genice one[hhhhhhchhhhhhhc] > SD.gro
 
 The `one` plug-in is included in [develop] (https://github.com/vitroid/GenIce/tree/develop) branch of GenIce. It will be merged into `master `soon.
 
