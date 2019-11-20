@@ -1,1 +1,0 @@
-Here we explain how the GenIce works.
