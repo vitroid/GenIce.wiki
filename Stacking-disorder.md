@@ -6,7 +6,7 @@ GenIce can use the `one` plug-in to generate ice I with any stacking order. For 
 
     % genice one[hhhhhhchhhhhhhc] > SD.gro
 
-The `one` plug-in is included in [develop] (https://github.com/vitroid/GenIce/tree/develop) branch of GenIce. It will be merged into `master `soon.
+The `one` plug-in is included in [develop] (https://github.com/vitroid/GenIce/tree/develop) branch of GenIce. It will be merged into `master` soon.
 
 ----
 
