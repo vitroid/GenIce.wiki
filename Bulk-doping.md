@@ -1,3 +1,12 @@
+When ions are doped into ice, you can specify the ion concentration (mole fraction) directly, rather than specifying locations individually.
+
+In the following example, 5% of the water molecules in the 2x2x2 lattice of ice 1h are replaced with Na and 5% with Cl. In general, you should specify `--nodep` because it is generally impossible to depolarize it.
+
+`````shell
+genice 1h -r 2 2 2 -c 5%=Na -a 5%=Cl --nodep
+````
+
+Note: The higher the ion concentration, the more likely it is to fail to produce a hydrogen bond arrangement that satisfies the ice rule.
 
 ----
 
