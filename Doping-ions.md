@@ -32,7 +32,7 @@ INFO   Cationize: {0: 'NH4'}.
 INFO   Number of inverted bonds by forced doping: 8
 ```
 
-Here 8 hydrogen bonds were reversed to implant the ions. To dope ions in hydrogen-ordered ice, some hydrogen bonds must be reversed, and the number depends on where and how many ions are doped. We have implemented a (quite elaborate) algorithm that minimizes the number of reversed hydrogen bonds.
+Eight hydrogen bonds were reversed to implant the ions. In order to dope ions into hydrogen-ordered ice, it is necessary to simultaneously reverse a series of hydrogen bonds connecting anions and cations. We have implemented a (quite elaborate) algorithm that minimizes the number of reversed hydrogen bonds.
 
 (You can use the `genice` command to dope ions in hydrogen-disordered ice.)
 
@@ -72,7 +72,7 @@ INFO   Anionize: {5: 'F'}.
 INFO   Cationize: {0: 'NH4'}.
 INFO   Number of inverted bonds by forced doping: 8
 ```
-イオンを埋めこむために、8本の水素結合が反転されました。水素秩序氷にイオンをドープするためには、かならず一部の水素結合を反転して無秩序化する必要がありますが、その本数はイオンをドープする場所と個数に依存します。ここでは、反転する水素結合数が最小で済むような(かなり凝った)アルゴリズムを実装しています。
+イオンを埋めこむために、8本の水素結合が反転されました。水素秩序氷にイオンをドープするためには、かならずアニオンとカチオンを結ぶひとつながりの水素結合列を一斉に反転する必要があります。ここでは、反転する水素結合数が最小で済むような(かなり凝った)アルゴリズムを実装しています。
 
 (水素無秩序氷にイオンをドープする場合はgeniceコマンドだけで作業することもできます。)
 
