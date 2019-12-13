@@ -8,7 +8,7 @@ genice CS2 --nodep -c 0=Na -a 1=Cl > CS2.gro
 
 *Note 1*: The numbers of cations and anions must be the same.  Otherwise, ice rule is never satisfied and the program does not stop.  
 
-*Note 2*: The option `--nodep` is also required because it is impossible to depolarize the structure containing ions.
+*Note 2*: The option `--nodep` might also be required because it is often impossible to depolarize the structure containing ions.
 
 *Note 3*: Protonic defects (H<sub>3</sub>O<sup>+</sup> and OH<sup>-</sup>) are not yet implemented.
 
@@ -50,7 +50,7 @@ genice CS2 --nodep -c 0=Na -a 1=Cl > CS2.gro
 
 注1:カチオンとアニオンの数は同じでなければなりません。そうでないと、アイスルールは満たされず、プログラムは停止しません。
 
-注2:イオンを含む構造を脱分極することは不可能なので、`--nodep`オプションも必要です。
+注2:イオンを含む構造は脱分極できない可能性があり、`--nodep`オプションが必要かもしれません。
 
 注3:プロトン性欠陥(H3O+とOH-)はまだ実装されていない。
 
