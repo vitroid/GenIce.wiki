@@ -98,11 +98,47 @@ It shows the center of mass position (cell relative) and number of faces for the
 analice output.gro -H H -O O -w tip4p -f cage[12-20:ring=4-6:JSON]
 ```
 
+If the input file contains multiple frames, you should specify the template of the output file name with `-o` option.
+
 JSON format contains the following information.
 
 * rings: A list of lists of water labels that make up each ring.
 * cages: A list of lists of labels for the rings that make up each cage.
 * ringpos, cagepos: A list of fractional positions of the centers of mass of rings and cages.
+
+Here is a sample python code to show the contents.
+
+```python
+import numpy as np
+import json
+with open("cages00000.json") as f:
+    cages = json.load(f)
+
+# the dimension of the cell; should be read from the gro file.
+cell = np.array([10.01000, 2.51000, 2.51000])
+
+# convert the vector to a diagonal matrix/
+cellmat = np.diag(cell)
+
+# fractional to absolute coordinate
+cagepos = np.array(cages["cagepos"]) @ cellmat
+print("Centers of the cages")
+print(cagepos)
+
+# rings is a list of the labels of molecules.
+# Only the water molecules are labelled and the number starts from zero.
+rings = cages["rings"]
+
+for cage in cages["cages"]:
+    # count the number of cycles (faces)
+    print(f"{len(cage)}-hedra")
+    for ringid in cage:
+        vertices = rings[ringid]
+        print(f"{len(vertices)}-gon", vertices)
+```
+
+
+
 
 The "polyhedron" that the cage plug-in can detect satisfies the following conditions and, unlike geometric polyhedra, allows curved faces. It does not detect cavities whose Euler characteristic is not 2, such as channels or pores.[MBO2007]
 
@@ -216,11 +252,44 @@ Cage 0: (0.3210629804603331, 0.5472966563158128, 0.296569238873769) 10 hedron
 analice output.gro -H H -O O -w tip4p -f cage[12-20:ring=4-6:JSON]
 ```
 
+入力ファイルに複数のフレームが含まれている場合、出力ファイル名のテンプレートを `-o` オプションで指定する必要があります。
+
+ここでは、内容を表示するためのpythonのサンプルコードを示します。
+
 JSON形式の内容は次の通りです。
 
 * rings: それぞれの環を構成する水分子のラベルのリストのリスト
 * cages: それぞれのケージを構成する環のラベルのリストのリスト
 * ringpos, cagepos: 環とケージの重心位置(セル相対)のリスト
+
+```python
+import numpy as np
+import json
+with open("cages00000.json") as f:
+    cages = json.load(f)
+
+# the dimension of the cell; should be read from the gro file.
+cell = np.array([10.01000, 2.51000, 2.51000])
+
+# convert the vector to a diagonal matrix/
+cellmat = np.diag(cell)
+
+# fractional to absolute coordinate
+cagepos = np.array(cages["cagepos"]) @ cellmat
+print("Centers of the cages")
+print(cagepos)
+
+# rings is a list of the labels of molecules.
+# Only the water molecules are labelled and the number starts from zero.
+rings = cages["rings"]
+
+for cage in cages["cages"]:
+    # count the number of cycles (faces)
+    print(f"{len(cage)}-hedra")
+    for ringid in cage:
+        vertices = rings[ringid]
+        print(f"{len(vertices)}-gon", vertices)
+```
 
 なお、cageプラグインが検出できる「多面体」とは以下の条件をみたすもので、幾何学的な多面体とは異なり、曲がった面を許容します。また、チャネルや細孔などの、Euler標数が2でない形状の空洞は検出しません。[MBO2007]
 
