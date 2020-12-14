@@ -50,7 +50,7 @@ In addition, the unit cell of the 2x2x2 SOD structure is made into a plugin.
 genice zeolite[SOD] -r 2 2 2 -f python > SOD.py
 ```
 
-Combine these two to create a plug-in that generates a 2x2x2 SOD structure containing cage information.
+Combine these two to create a plug-in that generates a 2x2x2 SOD structure containing cage information. (Warning: this does not work with GenIce2.)
 
 ```bash
 mkdir lattices
@@ -59,8 +59,14 @@ cat SOD.py cages.py > lattices/SOD222.py
 
 The new plug-in is used to generate SOD structures containing methane in all 14-hedral cages.
 
-```
+```shell
 genice SOD222 -g 14=me > SOD222+me.gro
+```
+
+In GenIce2, the `--assess_cages` option has been added for cases where cage information is not included in the crystal lattice data. In the example below, one of the dodecahedral cages of the DOH (sH) hydrate (there are two types) is filled with methane.
+
+```shell
+genice.x DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
 ```
 
 ## Look up cages in Gromacs outputs
@@ -204,7 +210,7 @@ Kelvin 14面体ケージ16個の中心のセル内相対座標が列挙されま
 genice zeolite[SOD] -r 2 2 2 -f python > SOD.py
 ```
 
-これら2つを連結して、ケージ情報を含む、SOD構造の2x2x2サイズの氷を生成するプラグインを作ります。
+これら2つを連結して、ケージ情報を含む、SOD構造の2x2x2サイズの氷を生成するプラグインを作ります。(この方法はGenIce2では使えません)
 
 ```bash
 mkdir lattices
@@ -213,8 +219,15 @@ cat SOD.py cages.py > lattices/SOD222.py
 
 新しいプラグインを使い、すべての14面体ケージにメタンが入ったSOD構造を生成します。
 
-```
+```shell
 genice SOD222 -g 14=me > SOD222+me.gro
+```
+
+GenIce2では、結晶格子のデータにケージの情報が含まれていない場合のために、--assess_cagesオプションが追加されました。下の例では、DOH (sH) ハイドレートの12面体ケージ(2種類ある)の一方をメタンで埋めます。
+
+
+```shell
+genice.x DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
 ```
 
 ## Gromacsの出力の中にケージを探す
