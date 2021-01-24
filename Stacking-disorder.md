@@ -8,7 +8,7 @@ One can use the `one` plug-in to generate ice I with any stacking order. For exa
 
 (Note: There also is an `eleven` plugin for hydrogen-ordered ice with stacking disorder.)
 
-The `one` plug-in is included in [develop](https://github.com/vitroid/GenIce/tree/develop) branch of GenIce. It will be merged into `master` soon.
+The `one` plug-in is included in genice2.
 
 ----
 
@@ -22,4 +22,4 @@ The `one` plug-in is included in [develop](https://github.com/vitroid/GenIce/tre
 
 (積層無秩序性をもつ水素秩序氷XIを生成する`eleven`プラグインもあります。)
 
-`one`プラグインは[`develop`ブランチ](https://github.com/vitroid/GenIce/tree/develop)に含まれています。近いうちに`master`に統合します。
+`one`プラグインはgenice2に含まれています。
