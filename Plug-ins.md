@@ -32,7 +32,7 @@ You can also implement your own output formats and analyses as plug-ins.
 
 The format plug-in is called at each stage of the seven stages that produce the crystal structure to assemble the output data in stages. For example, if the output data is composed up to the second stage, the processing after the third stage is not performed. Each plug-in specifies what to do at each stage.
 
-## Loaderプラグイン
+## Loader plug-in
 
 While `genice` uses the lattice plug-in to generate a new crystal structure, `analice` reads an existing coordinate file and processes it. The loader plug-in is used by `analice` to read coordinate files of various formats.
 
