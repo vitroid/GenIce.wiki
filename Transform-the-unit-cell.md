@@ -25,6 +25,11 @@ Generate a new ice structure with the produced plugin.
 
 a and b axes of the resultant structure is √2 times longer than the original cubic cell.
 
+![Illustration of reshape](https://github.com/vitroid/GenIce/raw/main/figure/reshape.png)
+
+Figure: Another example of `reshape`.
+
+
 ----
 
 GenIceで生成される最小の結晶構造は、本来の単位胞とは形も大きさも異なる場合があります。例えば氷Icの単位胞はあまりに小さくて、水素結合ネットワークの環構造を数えるのに支障があるので、本来の単位胞の倍の大きさになっています。また、氷IIの単位胞は本来なら菱面体型ですが、GenIceが生成する氷IIの最小構造は、単位胞をいくつか融合してできた直方体の形になっています。GenIceではこれを単位胞と呼びます。
@@ -57,5 +62,7 @@ reshapeプラグインの9個の整数は、新しくとりなおしたa,b,c軸�
 こうして得られる構造は、a,b軸がもとの単位胞の√2倍の長さになっています。
 
 
+![Illustration of reshape](https://github.com/vitroid/GenIce/raw/main/figure/reshape.png)
 
+Figure: Another example of `reshape`.
 
