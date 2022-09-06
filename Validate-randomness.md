@@ -33,7 +33,7 @@ Compare this approximation with the ring orientation statistics in the genice-ge
 The following example tests the frequency of the four-membered ring in ice VI.
 
 ```bash
-$ genice 6 -f _ringstat -r 4 4 4  |less
+$ genice2 6 -f _ringstat -r 4 4 4  |less
 
 4 0 0000 16/41 0.39024 265/640 0.41406 
 4 1 0001 16/41 0.39024 224/640 0.35000 
@@ -87,7 +87,7 @@ Kirkwood G is defined as follows to measure the long-range correlation in the di
 以下の例では、氷VIの四員環の出現頻度を検定しています。
 
 ```bash
-$ genice 6 -f _ringstat -r 4 4 4  |less
+$ genice2 6 -f _ringstat -r 4 4 4  |less
 
 4 0 0000 16/41 0.39024 265/640 0.41406 
 4 1 0001 16/41 0.39024 224/640 0.35000 
