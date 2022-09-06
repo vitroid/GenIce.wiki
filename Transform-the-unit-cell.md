@@ -42,7 +42,7 @@ GenIceで生成される最小の結晶構造は、本来の単位胞とは形�
 
 ```bash
 % mkdir lattices
-% genice 1c -f reshape[1,1,0,1,-1,0,0,0,1] > lattices/1c110.py
+% genice2 1c -f reshape[1,1,0,1,-1,0,0,0,1] > lattices/1c110.py
 ```
 
 reshapeプラグインの9個の整数は、新しくとりなおしたa,b,c軸の方向を示しています。もとの単位胞の軸をa,b,c、新しい単位胞の軸をA,B,Cと書くと、
