@@ -4,9 +4,11 @@ The relationship between ice Ic and ice Ih can be likened to that between fcc (f
 
 One can use the `one` plug-in to generate ice I with any stacking order. For example, if you want to generate a crystal with five layers of ice Ih and one layer of ice Ic, do the following.
 
-    % genice one[hhhhhhchhhhhhhc] > SD.gro
+    % genice2 one[hhhhhhchhhhhhhc] > SD.gro
 
 (Note: There also is an `eleven` plugin for hydrogen-ordered ice with stacking disorder.)
+
+(Note 2: Brackets may require quotation marks to avoid interference by the shell)
 
 The `one` plug-in is included in genice2.
 
@@ -18,8 +20,10 @@ The `one` plug-in is included in genice2.
 
 `one`プラグインを使うことで、任意のスタッキング順序の氷を生成できます。例えば、氷Ihが5層に対し、氷Icが1層介在した結晶を生成したいなら、以下のようにして下さい。
 
-    % genice one[hhhhhchhhhhc] > SD.gro
+    % genice2 one[hhhhhchhhhhc] > SD.gro
 
 (積層無秩序性をもつ水素秩序氷XIを生成する`eleven`プラグインもあります。)
+
+(シェルによっては角括弧をパターンマッチングと誤解する場合があります。引用符をつけて下さい。)
 
 `one`プラグインはgenice2に含まれています。
