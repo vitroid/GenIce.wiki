@@ -4,10 +4,10 @@ Group 14 elements have a four-coordination network structure like ice, and their
 
 From the CIF files (Crystallographic Information File) provided in these references, ice structures can be created.
 
-First, install `genice-cif`.
+First, install `genice2-cif`.
 
 ```
-$ pip install genice-cif
+$ pip install genice2-cif
 ```
 
 This is used to convert CIF files to GenIce's `lattices` plugin.
@@ -31,10 +31,10 @@ $ genice2 crystal > crystal.gro
 
 これらの文献で提供されているCIFファイル (Crystallographic Information File)から、氷の構造を作ることができます。
 
-まず、`genice-cif`をインストールして下さい。
+まず、`genice2-cif`をインストールして下さい。
 
 ```
-$ pip install genice-cif
+$ pip install genice2-cif
 ```
 
 これを用い、CIF ファイルをGenIceの`lattices`プラグインに変換します。
