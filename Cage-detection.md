@@ -8,14 +8,14 @@ genice2 DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
 
 ## Look up cages in Gromacs outputs
 
-(This may be obsolete for GenIce2/AnalIce2.)
+When Gromacs simulates the spontaneous formation of a clathrate hydrate from an aqueous solution, the trajectory may have a cage-like structure. You can also use `genice2-cage 'to find it out.
 
-When Gromacs simulates the spontaneous formation of a clathrate hydrate from an aqueous solution, the trajectory may have a cage-like structure. You can also use `genice-cage 'to find it out.
+`pip install genice2-cage`
 
 A typical clathrate hydrate cage is a 10- to 20-hedral cage consisting of only 4-, 5-, or 6-membered rings. To detect this, use a command such as the following:
 
 ```bash
-analice output.gro -H H -O O -w tip4p -f cage[10-20:ring=4-6]
+analice2 output.gro -H H -O O -w tip4p -f cage[10-20:ring=4-6]
 ```
 
 `-H` and `-O` specifies the labels for hydrogen and oxygen in the Gromacs file.
@@ -40,7 +40,7 @@ Cage 0: (0.3210629804603331, 0.5472966563158128, 0.296569238873769) 10 hedron
 It shows the center of mass position (cell relative) and number of faces for the cage, the center of mass position and number of vertices (water molecule) for each face, and labels for the vertices that make up the face. If you find it a bit verbose for readability, choose the JSON format. The JSON format is easy to read in a variety of programming languages.
 
 ```bash
-analice output.gro -H H -O O -w tip4p -f cage[12-20:ring=4-6:JSON]
+analice2 output.gro -H H -O O -w tip4p -f cage[12-20:ring=4-6:JSON]
 ```
 
 If the input file contains multiple frames, you should specify the template of the output file name with `-o` option.
@@ -108,14 +108,14 @@ genice2 DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
 
 ## Gromacsの出力の中にケージを探す
 
-(This may be obsolete for GenIce2/AnalIce2.)
+クラスレートハイドレートが水溶液から自発的に生成するような条件をGromacsでシミュレーションすると、トラジェクトリの中に、ケージのような構造ができているかもしれません。これを見付けだすのにも、`genice2-cage`が利用できます。
 
-クラスレートハイドレートが水溶液から自発的に生成するような条件をGromacsでシミュレーションすると、トラジェクトリの中に、ケージのような構造ができているかもしれません。これを見付けだすのにも、`genice-cage`が利用できます。
+`pip install genice2-cage`
 
 典型的なクラスレートハイドレートのケージは10〜20面体で、4、5、6員環のみからできています。これを検出するには、以下のようなコマンドを使います。
 
 ```bash
-analice output.gro -H H -O O -w tip4p -f cage[10-20:ring=4-6]
+analice2 output.gro -H H -O O -w tip4p -f cage[10-20:ring=4-6]
 ```
 
 `-H`と`-O`はGromacsファイル内での水素と酸素のラベルです。
@@ -140,7 +140,7 @@ Cage 0: (0.3210629804603331, 0.5472966563158128, 0.296569238873769) 10 hedron
 ケージの重心位置(セル内相対)と面の数、それぞれの面の重心位置と頂点(水分子)の数、面を構成する頂点のラベルが表示されています。可読性のために少し冗長だと感じる場合は、JSON形式を選びましょう。JSON形式なら、さまざまなプログラム言語で簡単に読みこめます。
 
 ```bash
-analice output.gro -H H -O O -w tip4p -f cage[12-20:ring=4-6:JSON]
+analice2 output.gro -H H -O O -w tip4p -f cage[12-20:ring=4-6:JSON]
 ```
 
 入力ファイルに複数のフレームが含まれている場合、出力ファイル名のテンプレートを `-o` オプションで指定する必要があります。
