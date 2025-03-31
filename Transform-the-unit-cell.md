@@ -16,7 +16,7 @@ You may want to reorient the axis in a different direction from the unit cell. F
 % genice2 1c --reshape 1,1,0,1,-1,0,0,0,1 -f gro > 1c110.gro
 ```
 
-Nine integers in the reshape plugin indicates the orientations of the axes. Write the axes of the original unit cell as a, b, and c, and the axes of the new unit cell as A, B, and C, then there is a following relation.
+Nine integers in the reshape option indicates the orientations of the axes. Write the axes of the original unit cell as a, b, and c, and the axes of the new unit cell as A, B, and C, then there is a following relation.
 
 * A = 1a + 1b + 0c
 * B = 1a - 1b + 0c
@@ -57,7 +57,7 @@ GenIceで生成される最小の結晶構造は、本来の結晶学的な単�
 % genice2 1c --reshape 1,1,0,1,-1,0,0,0,1 -f gro > 1c110.gro
 ```
 
-reshapeプラグインの9個の整数は、新しくとりなおしたa,b,c軸の方向を示しています。もとの単位胞の軸をa,b,c、新しい単位胞の軸をA,B,Cと書くと、
+reshapeオプションの9個の整数は、新しくとりなおしたa,b,c軸の方向を示しています。もとの単位胞の軸をa,b,c、新しい単位胞の軸をA,B,Cと書くと、
 
 * A = 1a + 1b + 0c
 * B = 1a - 1b + 0c
