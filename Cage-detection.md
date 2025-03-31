@@ -1,75 +1,14 @@
 ## Cage information is missing in the crystal structure
 
-The lattice plug-in, which produces the crystal structure of a typical classlet hydrate, such as CS1 (sI) or CS2 (sII), also contains information about the cage position, making it easy to position the guests, as [Clathrate hydrates](https://github.com/vitroid/GenIce/wiki/Clathrate-hydrates) also notes.
-
-In other cases, such as [Zeolitic ices](https://github.com/vitroid/GenIce/wiki/Zeolitic-ices), guests cannot be placed because the cage is not located.
-
-Use the cage plug-in to estimate the cage position based on the network structure.
-
-```bash
-pip install genice-cage
-```
-
-In this example, the `genice-cif` plug-in is used to generate ice of the zeolite SOD structure with `genice`, and the cage plug-in is used to locate the cage.
-
-```bash
-pip install genice-cif genice-cage
-genice zeolite[SOD] -r 2 2 2 -f cage[python] > cages.py
-```
-
-We add `-r 2 2 2 'because if the unit cell is too small, one cage will span the unit cell and the cage will not be detected normally.
-
-You will get the output.
-
-```python
-cages="""
-14         0.5000 0.5000 0.5000
-14         0.7500 0.2500 0.7500
-14         0.5000 0.0000 0.4286
-14         0.7500 0.7500 0.2500
-14         0.0000 0.0000 0.0000
-14         0.7500 0.6786 0.7500
-14         0.2500 0.7500 0.2500
-14         0.0000 0.5000 0.9286
-14         0.2500 0.6786 0.7500
-14         0.5000 0.5000 0.9286
-14         0.7500 0.2500 0.1786
-14         0.0000 0.0000 0.4286
-14         0.5000 0.0000 0.0000
-14         0.0000 0.5000 0.5000
-14         0.2500 0.2500 0.1786
-14         0.2500 0.2500 0.7500
-"""
-```
-
-The cell-relative coordinates of the center of 16 Kelvin 14-hedral cages are listed.
-
-In addition, the unit cell of the 2x2x2 SOD structure is made into a plugin.
-
-```bash
-genice zeolite[SOD] -r 2 2 2 -f python > SOD.py
-```
-
-Combine these two to create a plug-in that generates a 2x2x2 SOD structure containing cage information. (Warning: this does not work with GenIce2.)
-
-```bash
-mkdir lattices
-cat SOD.py cages.py > lattices/SOD222.py
-```
-
-The new plug-in is used to generate SOD structures containing methane in all 14-hedral cages.
-
-```shell
-genice SOD222 -g 14=me > SOD222+me.gro
-```
-
 In GenIce2, the `--assess_cages` option has been added for cases where cage information is not included in the crystal lattice data. In the example below, one of the dodecahedral cages of the DOH (sH) hydrate (there are two types) is filled with methane.
 
 ```shell
-genice.x DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
+genice2 DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
 ```
 
 ## Look up cages in Gromacs outputs
+
+(This may be obsolete for GenIce2/AnalIce2.)
 
 When Gromacs simulates the spontaneous formation of a clathrate hydrate from an aqueous solution, the trajectory may have a cage-like structure. You can also use `genice-cage 'to find it out.
 
@@ -160,77 +99,16 @@ The "polyhedron" that the cage plug-in can detect satisfies the following condit
 
 ## 結晶構造にケージの情報が含まれていない場合
 
-CS1 (sI)やCS2 (sII)のような典型的なクラスレートハイドレートの結晶構造を生成するlatticeプラグインには、ケージの位置に関する情報も含まれていますので、[Clathrate hydrates](https://github.com/vitroid/GenIce/wiki/Clathrate-hydrates)にも書いたように、ゲストを簡単に配置することができます。
-
-一方、[Zeolite DBから入手した氷](https://github.com/vitroid/GenIce/wiki/Zeolitic-ices)などの場合には、ケージの位置が特定されていないので、ゲストを配置できません。
-
-ネットワークの構造をもとに、ケージの位置を推定するには、cageプラグインを使用します。
-
-```bash
-pip install genice-cage
-```
-
-ここでは、`genice-cif`プラグインを使ってゼオライトSODの構造の氷を`genice`で生成し、cageプラグインでそのケージの位置を特定します。
-
-```bash
-pip install genice-cif genice-cage
-genice zeolite[SOD] -r 2 2 2 -f cage[python] > cages.py
-```
-
-ここで`-r 2 2 2`を加えたのは、単位胞が小さすぎると1つのケージが単位胞をまたいでしまい、正常にケージを検出できないためです。
-
-次のような出力が得られます。
-
-```python
-cages="""
-14         0.5000 0.5000 0.5000
-14         0.7500 0.2500 0.7500
-14         0.5000 0.0000 0.4286
-14         0.7500 0.7500 0.2500
-14         0.0000 0.0000 0.0000
-14         0.7500 0.6786 0.7500
-14         0.2500 0.7500 0.2500
-14         0.0000 0.5000 0.9286
-14         0.2500 0.6786 0.7500
-14         0.5000 0.5000 0.9286
-14         0.7500 0.2500 0.1786
-14         0.0000 0.0000 0.4286
-14         0.5000 0.0000 0.0000
-14         0.0000 0.5000 0.5000
-14         0.2500 0.2500 0.1786
-14         0.2500 0.2500 0.7500
-"""
-```
-
-Kelvin 14面体ケージ16個の中心のセル内相対座標が列挙されました。
-
-また、SOD構造の2x2x2倍構造の単位胞をplugin化します。
-
-```bash
-genice zeolite[SOD] -r 2 2 2 -f python > SOD.py
-```
-
-これら2つを連結して、ケージ情報を含む、SOD構造の2x2x2サイズの氷を生成するプラグインを作ります。(この方法はGenIce2では使えません)
-
-```bash
-mkdir lattices
-cat SOD.py cages.py > lattices/SOD222.py
-```
-
-新しいプラグインを使い、すべての14面体ケージにメタンが入ったSOD構造を生成します。
-
-```shell
-genice SOD222 -g 14=me > SOD222+me.gro
-```
-
 GenIce2では、結晶格子のデータにケージの情報が含まれていない場合のために、--assess_cagesオプションが追加されました。下の例では、DOH (sH) ハイドレートの12面体ケージ(2種類ある)の一方をメタンで埋めます。
 
 
 ```shell
-genice.x DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
+genice2 DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
 ```
 
 ## Gromacsの出力の中にケージを探す
+
+(This may be obsolete for GenIce2/AnalIce2.)
 
 クラスレートハイドレートが水溶液から自発的に生成するような条件をGromacsでシミュレーションすると、トラジェクトリの中に、ケージのような構造ができているかもしれません。これを見付けだすのにも、`genice-cage`が利用できます。
 
