@@ -17,9 +17,9 @@ Some of these can be identified by moving the start point or rotating the ring b
 
 These frequencies of occurrence can be modeled using the following approximations:
 
-1.All nodes have four connections.
-2.All nodes have input 2 and output 2 connections. (ice rule)
-3.There is no ring other than the four-membered ring of interest. (Bethe approximation)
+1. All nodes have four connections.
+2. All nodes have input 2 and output 2 connections. (ice rule)
+3. There is no ring other than the four-membered ring of interest. (Bethe approximation)
 
 Then the occurrence probabilities of them can be approximated as:
 
