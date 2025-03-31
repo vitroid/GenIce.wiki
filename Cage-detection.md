@@ -8,9 +8,11 @@ genice2 DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
 
 ## Look up cages in Gromacs outputs
 
-When Gromacs simulates the spontaneous formation of a clathrate hydrate from an aqueous solution, the trajectory may have a cage-like structure. You can also use `genice2-cage 'to find it out.
+When Gromacs simulates the spontaneous formation of a clathrate hydrate from an aqueous solution, the trajectory may have a cage-like structure. You can use the external `genice2-cage` plugin to find it out.
 
-`pip install genice2-cage`
+```bash
+pip install genice2-cage
+```
 
 A typical clathrate hydrate cage is a 10- to 20-hedral cage consisting of only 4-, 5-, or 6-membered rings. To detect this, use a command such as the following:
 
@@ -108,9 +110,11 @@ genice2 DOH --assess_cages -r 2 2 2 -g A12a=me > output.gro
 
 ## Gromacsの出力の中にケージを探す
 
-クラスレートハイドレートが水溶液から自発的に生成するような条件をGromacsでシミュレーションすると、トラジェクトリの中に、ケージのような構造ができているかもしれません。これを見付けだすのにも、`genice2-cage`が利用できます。
+クラスレートハイドレートが水溶液から自発的に生成するような条件をGromacsでシミュレーションすると、トラジェクトリの中に、ケージのような構造ができているかもしれません。これを見付けだすのに、拡張プラグイン`genice2-cage`が利用できます。
 
-`pip install genice2-cage`
+```bash
+pip install genice2-cage
+```
 
 典型的なクラスレートハイドレートのケージは10〜20面体で、4、5、6員環のみからできています。これを検出するには、以下のようなコマンドを使います。
 
