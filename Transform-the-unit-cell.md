@@ -24,7 +24,7 @@ Nine integers in the reshape plugin indicates the orientations of the axes. Writ
 
 a and b axes of the resultant structure is √2 times longer than the original cubic cell.
 
-In another case, if you want to make an orthorhombic unit cell from a cubic cell of ice Ic or from a rhombohedral cell if ice II and IV, use the following conversion matrix.
+In another case, if you want to make an orthorhombic unit cell from a cubic cell of ice Ic or from a rhombohedral cell of ice II and IV, use the following conversion matrix.
 
 ```
 genice2 II --reshape 1,1,1,1,-1,0,1,1,-2 -f gro > ice2.gro
