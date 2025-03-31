@@ -3,7 +3,7 @@
 
 ***
 
-The smallest crystal structure produced by GenIce may differ in shape and size from the original unit cell. For example, the original unit cell of ice Ic is so small and the unit cell in GenIce is twice as large as the original unit cell because of the difficulty in counting the ring structure of the hydrogen-bonding network. The unit cell of ice II is rhombohedral, but the smallest structure of ice II produced by GenIce is a rectangular parallelepiped formed by fusing several cells. In GenIce, this is called the unit cell.
+The smallest crystal structure produced by GenIce may differ in shape and size from the crystallographic unit cell. For example, the crystallographic unit cell of ice Ic is so small and the unit cell in GenIce is twice as large as the crystallographic unit cell because of the difficulty in counting the ring structure of the hydrogen-bonding network. In GenIce, this is called the unit cell.
 
 Use the `--rep 'option to repeat the unit cells along the a, b, and c axes. In the following example, the unit cell of ice Ih is repeated 2, 3, and 5 times along the a, b, and c axes to produce a structure of 480 molecules.
 
@@ -44,7 +44,7 @@ Note that not all cells can be converted to an orthorhombic cell.
 
 ----
 
-GenIceで生成される最小の結晶構造は、本来の単位胞とは形も大きさも異なる場合があります。例えば氷Icの単位胞はあまりに小さくて、水素結合ネットワークの環構造を数えるのに支障があるので、本来の単位胞の倍の大きさになっています。また、氷IIの単位胞は本来なら菱面体型ですが、GenIceが生成する氷IIの最小構造は、単位胞をいくつか融合してできた直方体の形になっています。GenIceではこれを単位胞と呼びます。
+GenIceで生成される最小の結晶構造は、本来の結晶学的な単位胞とは形も大きさも異なる場合があります。例えば氷Icの単位胞はあまりに小さくて、水素結合ネットワークの環構造を数えるのに支障があるので、本来の結晶学的な単位胞の倍の大きさになっています。GenIceではこれを単位胞と呼びます。
 
 単位胞をa,b,c軸方向に整数倍した構造を生成するには、`--rep`オプションを使います。以下の例では、氷Ihの単位胞をa,b,c軸方向にそれぞれ2、3、5倍した、480分子からなる構造を生成します。
 
