@@ -14,6 +14,8 @@ genice CS2 --nodep -c 0=Na -a 1=Cl > CS2.gro
 
 ## Doping ions in a hydrogen-ordered ice
 
+(Unfortunately, `dope` branch has been abandoned in 2019. Merging to main is not planned for now.)
+
 Ions can now be doped into hydrogen-ordered ice (such as ice 2 and ice 8) with the `dope` branch.
 For example, to dope ions in ice 2, first use genice to create the structure of ice 2.
 
@@ -55,6 +57,8 @@ genice CS2 --nodep -c 0=Na -a 1=Cl > CS2.gro
 注3:プロトン性欠陥(H3O+とOH-)はまだ実装されていない。
 
 ## 水素秩序氷にイオンドープ
+
+(残念なことに、`dope`ブランチは2019以来放置されたままです。 `main`への組込みは今のところ計画されていません。)
 
 `dope`ブランチで、水素秩序氷(氷2や氷8)にもイオンをドープできるようになりました。
 例えば、氷2にイオンをドープする場合には、まずgeniceで氷2の構造を作ります。
