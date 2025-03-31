@@ -41,6 +41,7 @@ Figure: Another example of `reshape`.
 In fact, the `--rep` option is just a special case of the `--reshape` option. The `--rep a b c` option is always replaced by `--reshape a,0,0,0,b,0,0,0,c`.
 
 Note that not all cells can be converted to an orthorhombic cell.
+
 ----
 
 GenIceで生成される最小の結晶構造は、本来の単位胞とは形も大きさも異なる場合があります。例えば氷Icの単位胞はあまりに小さくて、水素結合ネットワークの環構造を数えるのに支障があるので、本来の単位胞の倍の大きさになっています。また、氷IIの単位胞は本来なら菱面体型ですが、GenIceが生成する氷IIの最小構造は、単位胞をいくつか融合してできた直方体の形になっています。GenIceではこれを単位胞と呼びます。
